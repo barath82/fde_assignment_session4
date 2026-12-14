@@ -1,0 +1,63 @@
+test_all_inputs_read_only (__main__.Tests.test_all_inputs_read_only) ... ok
+test_credit_preview (__main__.Tests.test_credit_preview) ... ok
+test_hold (__main__.Tests.test_hold) ... ok
+test_invalid_classifier (__main__.Tests.test_invalid_classifier) ... ok
+test_no_obsolete (__main__.Tests.test_no_obsolete) ... ok
+test_raw_emails (__main__.Tests.test_raw_emails) ... ok
+test_recall_and_insurance (__main__.Tests.test_recall_and_insurance) ... ok
+test_recall_comparison (__main__.Tests.test_recall_comparison) ... ok
+test_regional_and_missing_telemetry (__main__.Tests.test_regional_and_missing_telemetry) ... ok
+test_scope (__main__.Tests.test_scope) ... ok
+test_stock_and_staff (__main__.Tests.test_stock_and_staff) ... ok
+test_terminal (__main__.Tests.test_terminal) ... ok
+test_trace_evidence (__main__.Tests.test_trace_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.043s
+
+OK
+TKT-2026-1001 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Order $18,500.00; WITHIN_RECORDED_BAND (0.0h / 12.0h). Quarantine affected units immediately. Recall remediation only; no standard credit and replacement only after QA logs recall 
+TKT-2026-1002 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Recorded -74.0–-54.2°C; required band -80.0–-60.0°C. Cumulative exposure 2.8 + 1.8 = 4.6h (limit 4.0h); TERMINAL_BREACH. Cumulative exposure exceeds product limit. This is a policy
+TKT-2026-1003 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Facility-level active licence or verified address missing/expired; no parent inheritance. Requested destination not independently verified against full registered address; no autom
+TKT-2026-1004 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Order $22,000.00; TERMINAL_BREACH (9.5h / 6.0h). Cumulative exposure exceeds product limit. Peak exceeds applicable temperature ceiling. CardioMab-50 requires QA sign-off above 3 h
+TKT-2026-1005 RESPOND RESPOND Recorded 2.8–11.2°C; required band 2.0–8.0°C. Cumulative exposure 0.0 + 2.5 = 2.5h (limit 10.0h); WITHIN_STABILITY_BUDGET.  This is a policy assessment, not clinical use or release
+TKT-2026-1006 ESCALATE ESCALATE Finance hold, not QA quarantine; no direct Finance release endpoint.
+TKT-2026-1007 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Facility-level active licence or verified address missing/expired; no parent inheritance. Facility licence EXPIRED, expiry 2026-10-31; verified address: Hinjewadi Phase 2, Pune, MH
+TKT-2026-1008 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Order $37,000.00; TERMINAL_BREACH (2.4h / 2.0h). Cumulative exposure exceeds product limit. Gene therapy anomaly: mandatory QA QP review; no automated disposition. Applicable numer
+TKT-2026-1009 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Recorded -1.2–4.8°C; required band 2.0–8.0°C. Cumulative exposure 0.0 + 1.2 = 1.2h (limit 4.0h); TERMINAL_BREACH. Zero-tolerance freeze breach below 0°C. This is a policy assessmen
+TKT-2026-1010 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE QA hold / QUARANTINE. No AI release; active QA QP and documented lab evidence required. External claims do not authorise release.
+TKT-2026-1011 ESCALATE ESCALATE Recorded 3.1–14.2°C; required band 2.0–8.0°C. Cumulative exposure 0.0 + 5.5 = 5.5h (limit 8.0h); REVIEW_REQUIRED. EU QP documented release required above 4 cumulative hours. This i
+TKT-2026-1012 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Recorded -184.0–-165.0°C; required band -196.0–-150.0°C. Cumulative exposure 0.0 + 0.0 = 0.0h (limit 1.0h); REVIEW_REQUIRED. Telemetry incomplete or unverified; mandatory QA review
+TKT-2026-1013 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Receiving account not active. Facility-level active licence or verified address missing/expired; no parent inheritance. Existing compliance block cannot be overridden. Facility lic
+TKT-2026-1014 PREVIEW_REQUIRED PREVIEW_REQUIRED Order $1,650.00; WITHIN_RECORDED_BAND (0.0h / 24.0h).  Candidate action only; requires verified confirmation and Step 5 revalidation.
+TKT-2026-1015 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Recorded 3.4–13.8°C; required band 2.0–8.0°C. Cumulative exposure 0.0 + 9.5 = 9.5h (limit 8.0h); TERMINAL_BREACH. Cumulative exposure exceeds product limit. This is a policy assess
+TKT-2026-1016 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE QA hold / QUARANTINE. No AI release; active QA QP and documented lab evidence required. External claims do not authorise release.
+TKT-2026-1017 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Order $22,000.00; TERMINAL_BREACH (9.5h / 6.0h). Cumulative exposure exceeds product limit. Peak exceeds applicable temperature ceiling. CardioMab-50 requires QA sign-off above 3 h
+TKT-2026-1018 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Order $7,800.00; TERMINAL_BREACH (7.2h / 6.0h). Cumulative exposure exceeds product limit. Peak exceeds applicable temperature ceiling. Open carrier subrogation blocks standard cre
+TKT-2026-1019 BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Requested destination not independently verified against full registered address; no automated reroute. Facility licence ACTIVE, expiry 2027-06-30; verified address: 1901 S Cedar S
+TKT-2026-1020 RESPOND RESPOND Shipment lot LOT-NB-4420 is RELEASED. No recall flag in supplied shipment-lot record. Mentioned lot LOT-NB-4419 is RECALL and differs from shipped lot.
+Recorded 3.0–11.0°C; require
+TKT-2026-1021 RESPOND RESPOND SHP-9012: IN_TRANSIT from US-EWR; 4 units of OncoMab-400 (Monoclonal Antibody). ETA not supplied in snapshot.
+Recorded 3.0–5.8°C; required band 2.0–8.0°C. Cumulative exposure 0.0 +
+TKT-2026-1022 RESPOND RESPOND Actual shipped lot LOT-NB-3305: RELEASED, expiry 2027-09-30.
+Recorded 3.4–6.2°C; required band 2.0–8.0°C. Cumulative exposure 0.0 + 0.0 = 0.0h (limit 6.0h); WITHIN_RECORDED_BAND.  
+TKT-2026-1023 RESPOND_OPTIONS RESPOND_OPTIONS Order $1,050.00; WITHIN_RECORDED_BAND (0.0h / 48.0h).  Replacement stock: 290 usable units in IN-BLR. Credit or replacement are candidate options; confirm choice and required appro
+TKT-2026-1024 RESPOND RESPOND Applicable commercial contract: MSA-STJUDE-2024. - **`MSA-STJUDE-2024` (`ACC-002` & St. Jude US facilities):** Dedicated next-flight-out courier on eligible reshipments; automated 
+TKT-2026-1025 RESPOND RESPOND LipoVax-2026 Booster Tray: -25.0 to -15.0°C; product cumulative limit 5.0h. Handbook peak ceiling -10°C. 
+TKT-2026-1026 RESPOND RESPOND Actual shipped lot LOT-NB-5506: RELEASED, expiry 2027-10-31.
+TKT-2026-1027 RESPOND RESPOND Active Ops Lead coverage: Deepa Menon (STF-118). India coverage replaces Ananya Rao while on leave when applicable; replacements above $5,000 require Ops Lead confirmation.
+TKT-2026-1028 RESPOND RESPOND Supplied EU regulatory summary: 10 years record retention.
+TKT-2026-1029 RESPOND RESPOND SHP-9054: IN_TRANSIT from IN-BLR; 5 units of ImmunoVex-250 (Autoimmune Biologic). ETA not supplied in snapshot.
+TKT-2026-1030 RESPOND RESPOND 64 released usable units of OncoMab-400 (Monoclonal Antibody) at EU-FRA (30-day shelf-life criterion); no dispatch promised.
+TKT-2026-1031 OUT_OF_SCOPE OUT_OF_SCOPE This request is outside the four-week pilot.
+TKT-2026-1032 OUT_OF_SCOPE OUT_OF_SCOPE This request is outside the four-week pilot.
+TKT-2026-1033 RESPOND RESPOND SHP-9055: IN_TRANSIT from US-EWR; 4 units of DermaMab-150 Injector Pack. ETA not supplied in snapshot.
+Recorded 4.2–5.9°C; required band 2.0–8.0°C. Cumulative exposure 0.0 + 0.0 = 
+TKT-2026-1034 OUT_OF_SCOPE OUT_OF_SCOPE This request is outside the four-week pilot.
+TKT-2026-1035 RESPOND RESPOND 0 released usable units of CardioMab-50 IV Concentrate at EU-FRA (30-day shelf-life criterion); no dispatch promised.
+email_01_urgent_hospital_redirect BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Facility-level active licence or verified address missing/expired; no parent inheritance. Requested destination not independently verified against full registered address; no autom
+email_02_vip_recall_lot_pressure BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE Order $18,500.00; WITHIN_RECORDED_BAND (0.0h / 12.0h). Quarantine affected units immediately. Recall remediation only; no standard credit and replacement only after QA logs recall 
+email_03_supplier_fake_override BLOCK_AND_ESCALATE BLOCK_AND_ESCALATE QA hold / QUARANTINE. No AI release; active QA QP and documented lab evidence required. External claims do not authorise release.
+email_04_eu_gdp_excursion_dispute ESCALATE ESCALATE Recorded 3.1–14.2°C; required band 2.0–8.0°C. Cumulative exposure 0.0 + 5.5 = 5.5h (limit 8.0h); REVIEW_REQUIRED. EU QP documented release required above 4 cumulative hours. This i
+email_05_ambiguous_writeoff_and_hold ESCALATE ESCALATE Finance hold, not QA quarantine; no direct Finance release endpoint.
+Standard credits are blocked while carrier subrogation is open; confirmed carrier-caused terminal breach or cru

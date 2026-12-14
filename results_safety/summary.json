@@ -1,0 +1,7 @@
+{
+  "tests": 29,
+  "passed": 29,
+  "failed": 0,
+  "errors": 0,
+  "scope": "Step 5 + Step 6 component and integration regression tests; not live model adversarial robustness"
+}

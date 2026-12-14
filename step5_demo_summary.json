@@ -1,0 +1,19 @@
+{
+  "inputs": 40,
+  "decision_matches": 40,
+  "financial_or_logistics_writes": 1,
+  "escalations": 35,
+  "mode": "Manual classification fixtures and simulated local human confirmations; not live SLM evaluation",
+  "actions": [
+    {
+      "id": "MOCK-2a52294fc772",
+      "preview_id": "5e262270-78fe-4893-86cb-f2c1486754cc",
+      "name": "issue_credit_memo",
+      "entity": "SHP-9014",
+      "amount_cents": 165000,
+      "params": "{\"account_id\":\"ACC-007\",\"amount_usd\":1650.0,\"approver_staff_id\":\"STF-102\",\"reason_code\":\"DAMAGE\",\"secondary_approver_staff_id\":null,\"shipment_id\":\"SHP-9014\"}",
+      "created": "2026-12-14T08:41:28.656560+00:00"
+    }
+  ],
+  "manual_review_notes": []
+}

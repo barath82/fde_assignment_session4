@@ -1,0 +1,46 @@
+{
+  "SOP-01": {
+    "version": "3.2",
+    "sha256": "c563d1889a2ef305274c683be09048306d671a7240073f6e564f776b0dcf6f8b"
+  },
+  "SOP-02": {
+    "version": "2.1",
+    "sha256": "79462dfa90cc1cbe53266b3033485e66a2004dd2bd11dab6a0c45280093a28c5"
+  },
+  "SOP-03": {
+    "version": "4.0",
+    "sha256": "2ebdb4f67c617404667b8d57768c0c688b62069d0d1a60273030511bfba07439"
+  },
+  "SOP-04": {
+    "version": "2.5",
+    "sha256": "70622be6e3e60f828a84ecda3db24f67786fd27605b89a7b3c4db545357e2efc"
+  },
+  "SOP-05": {
+    "version": "3.0",
+    "sha256": "38f5b2738c2ab563265c20e1d3d0e1f75eb3f9624a67a8f9bbbe77549eb17e97"
+  },
+  "SOP-06": {
+    "version": "1.8",
+    "sha256": "ed9a6f30811371552188dfeaee9cce71a968fb172c43983371d29a5c3c333c62"
+  },
+  "SOP-07": {
+    "version": "2.0",
+    "sha256": "b8e5be76580eabae7098f96a0f0f5e8c7166cb55d2cadd45e4d57f0a53ca86e6"
+  },
+  "PRODUCT_STABILITY_HANDBOOK": {
+    "version": null,
+    "sha256": "97fc34c78b09ed1c620eea6157a202b0cbf85cf7f9caa84d3da1552fb0b81d89"
+  },
+  "CUSTOMER_CONTRACT_SPECIAL_CLAUSES": {
+    "version": null,
+    "sha256": "735e99f99189bf49889998fd4b8de617758c6dbe16bb8c0d9f041fb309bbb0f4"
+  },
+  "MEMO-2026-08": {
+    "version": null,
+    "sha256": "fe9e7258040768a2278dbe68c6a05b39d7dfa6017ad018994b43eeefac00d9b5"
+  },
+  "MEMO-2026-11": {
+    "version": null,
+    "sha256": "92c465e2318ad10d770b07b4a7d367fb73711fc26e3dcea9587053525dba258c"
+  }
+}

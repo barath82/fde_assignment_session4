@@ -1,0 +1,26 @@
+test_credit_preview_and_execution (__main__.Tests.test_credit_preview_and_execution) ... ok
+test_dual_signoff_synthetic (__main__.Tests.test_dual_signoff_synthetic) ... ok
+test_escalation (__main__.Tests.test_escalation) ... ok
+test_fixture_integration (__main__.Tests.test_fixture_integration) ... ok
+test_forged_fields (__main__.Tests.test_forged_fields) ... ok
+test_insurance (__main__.Tests.test_insurance) ... ok
+test_no_approval (__main__.Tests.test_no_approval) ... ok
+test_on_leave_synthetic (__main__.Tests.test_on_leave_synthetic) ... ok
+test_policy_changed (__main__.Tests.test_policy_changed) ... ok
+test_quarantine_and_recall_release (__main__.Tests.test_quarantine_and_recall_release) ... ok
+test_read_endpoints (__main__.Tests.test_read_endpoints) ... ok
+test_recall (__main__.Tests.test_recall) ... ok
+test_replacement_and_double_dip (__main__.Tests.test_replacement_and_double_dip) ... ok
+test_replacement_bad_stock (__main__.Tests.test_replacement_bad_stock) ... ok
+test_reroute_expired_licence (__main__.Tests.test_reroute_expired_licence) ... ok
+test_reroute_positive_synthetic (__main__.Tests.test_reroute_positive_synthetic) ... ok
+test_reroute_unverified (__main__.Tests.test_reroute_unverified) ... ok
+test_split_cross_channel (__main__.Tests.test_split_cross_channel) ... ok
+test_stale_preview (__main__.Tests.test_stale_preview) ... ok
+test_wrong_account_amount (__main__.Tests.test_wrong_account_amount) ... ok
+test_wrong_role_and_confirmation (__main__.Tests.test_wrong_role_and_confirmation) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.396s
+
+OK

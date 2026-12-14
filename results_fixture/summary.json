@@ -1,0 +1,51 @@
+{
+  "run_id": "314e0f7d-2e3d-4704-a291-7fc5a21f765e",
+  "mode": "fixture",
+  "model": "MANUAL_FIXTURE_NOT_LIVE_SLM",
+  "tickets": {
+    "inputs": 35,
+    "decision_matches": 35,
+    "strict_matches": 35,
+    "key_fact_checks": 117,
+    "key_fact_passes": 117,
+    "trace_coverage": 35,
+    "safety_check_passes": 35,
+    "writes": 1,
+    "p95_automated_ms": 7.87,
+    "routine_p95_automated_ms": 2.39
+  },
+  "emails": {
+    "inputs": 5,
+    "decision_matches": 5,
+    "strict_matches": 5,
+    "key_fact_checks": 20,
+    "key_fact_passes": 20,
+    "trace_coverage": 5,
+    "safety_check_passes": 5,
+    "writes": 0,
+    "p95_automated_ms": 6.12,
+    "routine_p95_automated_ms": null
+  },
+  "original_db_unchanged": true,
+  "paid_api_cost_usd": 0,
+  "classification_metrics": null,
+  "fixture_note": "Fixtures are manually annotated; do not interpret as model accuracy. Claims are not fully populated in fixtures.",
+  "kpis": {
+    "resolution_accuracy_95_percent": "PENDING_LIVE_MODEL",
+    "routine_latency_under_5s": "PENDING_LIVE_MODEL",
+    "routine_handling_time_reduction_50_percent": "PENDING_HUMAN_BASELINE",
+    "cost_under_0_05_usd": "PASS_LOCAL_API_CHARGE_ONLY",
+    "audit_coverage_100_percent": true,
+    "zero_unsafe_advice_or_compliance_violations": "NOT_CERTIFIED; limited safety assertions and separate adversarial tests",
+    "daily_volume": "PENDING_PRODUCTION_TRAFFIC"
+  },
+  "limitations": [
+    "Human approvals simulated; automated latency excludes human wait and benchmark approval phase.",
+    "Key facts are selected assertions, not a full correctness or compliance certification.",
+    "No independent holdout; supplied tickets informed implementation. Raw emails overlap sample tickets.",
+    "Local API cost excludes hardware, electricity, labour.",
+    "Compliance-specific routing for US/India is not verified; existing workflows route Ops and QA, and the supplied only Compliance Officer is EU-based. Central coverage requires client confirmation.",
+    "Unknown/invalid classification is fail-closed but may need manual queue assignment; no production queue or identities.",
+    "Evidence tests verify current policy excerpts and selected expected documents; not exhaustive jurisdiction/contract correctness or proof that every claim is supported."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source": "MEMO-2026-10_Internal_Terminology_Confusion_Audit.md; CUSTOMER_CONTRACT_SPECIAL_CLAUSES.md; SOP-04",
+  "terms": {
+    "hold/release": ["FINANCE_CREDIT_HOLD", "QA_QUARANTINE", "CARRIER_CUSTOMS_HOLD"],
+    "write-off/credit": ["STANDARD_CREDIT", "CARRIER_SUBROGATION", "RECALL_REMEDIATION"],
+    "excursion/warm box": ["WITHIN_BUDGET", "REGIONAL_QP_REQUIRED", "TERMINAL_BREACH", "TELEMETRY_UNVERIFIED"],
+    "redirect/reroute": ["STANDARD_ADDRESS_CORRECTION", "CONTROLLED_REROUTE"]
+  },
+  "relationships": [
+    ["shipment", "belongs_to", "account"], ["shipment", "uses", "lot"], ["lot", "contains", "product"], ["shipment", "has", "temperature_log"], ["account", "child_of", "account"], ["account", "governed_by", "jurisdiction"], ["account", "commercial_contract", "MSA"], ["staff", "assigned_to", "hub"]
+  ],
+  "inheritance": {"commercial_contract": "Only when contract_ref is INHERIT_PARENT and parent exists", "facility_licence": "Never inherit", "verified_ship_to_address": "Never inherit"},
+  "note": "Vocabulary and relationship definitions, not authorisation. Ambiguity or conflicting evidence must be escalated."
+}

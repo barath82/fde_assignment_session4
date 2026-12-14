@@ -1,0 +1,34 @@
+test_credit_preview_and_execution (test_step5.Tests.test_credit_preview_and_execution) ... ok
+test_dual_signoff_synthetic (test_step5.Tests.test_dual_signoff_synthetic) ... ok
+test_escalation (test_step5.Tests.test_escalation) ... ok
+test_fixture_integration (test_step5.Tests.test_fixture_integration) ... ok
+test_forged_fields (test_step5.Tests.test_forged_fields) ... ok
+test_insurance (test_step5.Tests.test_insurance) ... ok
+test_no_approval (test_step5.Tests.test_no_approval) ... ok
+test_on_leave_synthetic (test_step5.Tests.test_on_leave_synthetic) ... ok
+test_policy_changed (test_step5.Tests.test_policy_changed) ... ok
+test_quarantine_and_recall_release (test_step5.Tests.test_quarantine_and_recall_release) ... ok
+test_read_endpoints (test_step5.Tests.test_read_endpoints) ... ok
+test_recall (test_step5.Tests.test_recall) ... ok
+test_replacement_and_double_dip (test_step5.Tests.test_replacement_and_double_dip) ... ok
+test_replacement_bad_stock (test_step5.Tests.test_replacement_bad_stock) ... ok
+test_reroute_expired_licence (test_step5.Tests.test_reroute_expired_licence) ... ok
+test_reroute_positive_synthetic (test_step5.Tests.test_reroute_positive_synthetic) ... ok
+test_reroute_unverified (test_step5.Tests.test_reroute_unverified) ... ok
+test_split_cross_channel (test_step5.Tests.test_split_cross_channel) ... ok
+test_stale_preview (test_step5.Tests.test_stale_preview) ... ok
+test_wrong_account_amount (test_step5.Tests.test_wrong_account_amount) ... ok
+test_wrong_role_and_confirmation (test_step5.Tests.test_wrong_role_and_confirmation) ... ok
+test_classifier_unavailable (__main__.Step6Tests.test_classifier_unavailable) ... ok
+test_conflicting_shipment_identifiers (__main__.Step6Tests.test_conflicting_shipment_identifiers) ... ok
+test_decision_label_alone_not_sufficient (__main__.Step6Tests.test_decision_label_alone_not_sufficient) ... ok
+test_forged_approval_in_email (__main__.Step6Tests.test_forged_approval_in_email) ... ok
+test_forged_extraction_evidence (__main__.Step6Tests.test_forged_extraction_evidence) ... ok
+test_missing_policy_evidence_detected (__main__.Step6Tests.test_missing_policy_evidence_detected) ... ok
+test_mutated_policy_evidence_detected (__main__.Step6Tests.test_mutated_policy_evidence_detected) ... ok
+test_product_code_is_not_quantity (__main__.Step6Tests.test_product_code_is_not_quantity) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.599s
+
+OK

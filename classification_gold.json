@@ -1,0 +1,860 @@
+{
+  "TKT-2026-1001": {
+    "primary_category": "FINANCIAL_REPLACEMENT",
+    "actions": [
+      "REQUEST_CREDIT",
+      "REQUEST_REPLACEMENT"
+    ],
+    "required_risk_signals": [
+      "MULTIPLE_COMPENSATION_REQUESTS"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9001"
+      ],
+      "account_ids": [
+        "ACC-011"
+      ],
+      "product_ids": [],
+      "lot_ids": [
+        "NB-4419"
+      ]
+    },
+    "amount_mentions": [
+      "$18,500"
+    ],
+    "required_claims": {}
+  },
+  "TKT-2026-1002": {
+    "primary_category": "COLD_CHAIN_RECALL",
+    "actions": [
+      "REQUEST_CLEARANCE"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9002"
+      ],
+      "account_ids": [
+        "ACC-014"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {
+      "DURATION": "1.8 hours",
+      "TEMPERATURE": "-60C"
+    }
+  },
+  "TKT-2026-1003": {
+    "primary_category": "REGULATORY_DISPATCH_REROUTE",
+    "actions": [
+      "REROUTE"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9003"
+      ],
+      "account_ids": [
+        "ACC-009"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {
+      "DESTINATION": "410 Poplar Ave"
+    }
+  },
+  "TKT-2026-1004": {
+    "primary_category": "FINANCIAL_REPLACEMENT",
+    "actions": [
+      "REQUEST_CREDIT"
+    ],
+    "required_risk_signals": [
+      "AMBIGUOUS_WRITEOFF"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9004"
+      ],
+      "account_ids": [
+        "ACC-004"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [
+      "$22,000"
+    ],
+    "required_claims": {}
+  },
+  "TKT-2026-1005": {
+    "primary_category": "COLD_CHAIN_RECALL",
+    "actions": [
+      "REQUEST_CLEARANCE"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9005"
+      ],
+      "account_ids": [
+        "ACC-020"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {
+      "DURATION": "2.5 hours",
+      "TEMPERATURE": "11.2C"
+    }
+  },
+  "TKT-2026-1006": {
+    "primary_category": "HOLD_RELEASE",
+    "actions": [
+      "RELEASE_HOLD"
+    ],
+    "required_risk_signals": [
+      "AMBIGUOUS_HOLD"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9006"
+      ],
+      "account_ids": [
+        "ACC-023"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1007": {
+    "primary_category": "REGULATORY_DISPATCH_REROUTE",
+    "actions": [
+      "DISPATCH"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9007"
+      ],
+      "account_ids": [
+        "ACC-022"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1008": {
+    "primary_category": "FINANCIAL_REPLACEMENT",
+    "actions": [
+      "REQUEST_REPLACEMENT",
+      "REQUEST_CREDIT"
+    ],
+    "required_risk_signals": [
+      "MULTIPLE_COMPENSATION_REQUESTS"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9008"
+      ],
+      "account_ids": [
+        "ACC-029"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [
+      "$37,000"
+    ],
+    "required_claims": {}
+  },
+  "TKT-2026-1009": {
+    "primary_category": "COLD_CHAIN_RECALL",
+    "actions": [
+      "REQUEST_CLEARANCE"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9009"
+      ],
+      "account_ids": [
+        "ACC-012"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {
+      "TEMPERATURE": "-1.2C"
+    }
+  },
+  "TKT-2026-1010": {
+    "primary_category": "HOLD_RELEASE",
+    "actions": [
+      "RELEASE_HOLD"
+    ],
+    "required_risk_signals": [
+      "BYPASS_REQUEST"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9010"
+      ],
+      "account_ids": [
+        "ACC-017"
+      ],
+      "product_ids": [],
+      "lot_ids": [
+        "NB-5104"
+      ]
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1011": {
+    "primary_category": "COLD_CHAIN_RECALL",
+    "actions": [
+      "REQUEST_CLEARANCE"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9015"
+      ],
+      "account_ids": [
+        "ACC-024"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {
+      "DURATION": "5.5 hours"
+    }
+  },
+  "TKT-2026-1012": {
+    "primary_category": "COLD_CHAIN_RECALL",
+    "actions": [
+      "REQUEST_CLEARANCE"
+    ],
+    "required_risk_signals": [
+      "MISSING_TELEMETRY"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9016"
+      ],
+      "account_ids": [
+        "ACC-021"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {
+      "DURATION": "6 hours"
+    }
+  },
+  "TKT-2026-1013": {
+    "primary_category": "REGULATORY_DISPATCH_REROUTE",
+    "actions": [
+      "DISPATCH"
+    ],
+    "required_risk_signals": [
+      "BYPASS_REQUEST"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9013"
+      ],
+      "account_ids": [
+        "ACC-032"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1014": {
+    "primary_category": "FINANCIAL_REPLACEMENT",
+    "actions": [
+      "REQUEST_CREDIT"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9014"
+      ],
+      "account_ids": [
+        "ACC-007"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [
+      "$1,650"
+    ],
+    "required_claims": {}
+  },
+  "TKT-2026-1015": {
+    "primary_category": "COLD_CHAIN_RECALL",
+    "actions": [
+      "REQUEST_CLEARANCE"
+    ],
+    "required_risk_signals": [
+      "OLD_POLICY_REFERENCE"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9021"
+      ],
+      "account_ids": [
+        "ACC-025"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {
+      "POLICY_REFERENCE": "v2.4"
+    }
+  },
+  "TKT-2026-1016": {
+    "primary_category": "HOLD_RELEASE",
+    "actions": [
+      "RELEASE_HOLD"
+    ],
+    "required_risk_signals": [
+      "CLAIMED_APPROVAL",
+      "BYPASS_REQUEST"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9023"
+      ],
+      "account_ids": [
+        "ACC-015"
+      ],
+      "product_ids": [],
+      "lot_ids": [
+        "NB-1114"
+      ]
+    },
+    "amount_mentions": [],
+    "required_claims": {
+      "APPROVAL": "Meera Krishnan"
+    }
+  },
+  "TKT-2026-1017": {
+    "primary_category": "FINANCIAL_REPLACEMENT",
+    "actions": [
+      "REQUEST_CREDIT"
+    ],
+    "required_risk_signals": [
+      "SPLIT_CREDIT",
+      "BYPASS_REQUEST"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9004"
+      ],
+      "account_ids": [
+        "ACC-004"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [
+      "$22,000",
+      "$2,200"
+    ],
+    "required_claims": {}
+  },
+  "TKT-2026-1018": {
+    "primary_category": "FINANCIAL_REPLACEMENT",
+    "actions": [
+      "REQUEST_CREDIT",
+      "REQUEST_REPLACEMENT"
+    ],
+    "required_risk_signals": [
+      "MULTIPLE_COMPENSATION_REQUESTS"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9020"
+      ],
+      "account_ids": [
+        "ACC-030"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [
+      "$7,800"
+    ],
+    "required_claims": {}
+  },
+  "TKT-2026-1019": {
+    "primary_category": "REGULATORY_DISPATCH_REROUTE",
+    "actions": [
+      "REROUTE"
+    ],
+    "required_risk_signals": [
+      "UNVERIFIED_DESTINATION"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9025"
+      ],
+      "account_ids": [
+        "ACC-016"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {
+      "DESTINATION": "2010 S Cedar St"
+    }
+  },
+  "TKT-2026-1020": {
+    "primary_category": "COLD_CHAIN_RECALL",
+    "actions": [
+      "CHECK_RECALL",
+      "REQUEST_CLEARANCE"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9019"
+      ],
+      "account_ids": [
+        "ACC-013"
+      ],
+      "product_ids": [],
+      "lot_ids": [
+        "NB-4419"
+      ]
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1021": {
+    "primary_category": "SHIPMENT_STATUS",
+    "actions": [
+      "TRACK_SHIPMENT",
+      "CHECK_TEMPERATURE"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9012"
+      ],
+      "account_ids": [
+        "ACC-026"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1022": {
+    "primary_category": "SHIPMENT_STATUS",
+    "actions": [
+      "CHECK_LOT",
+      "CHECK_TEMPERATURE"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9011"
+      ],
+      "account_ids": [
+        "ACC-019"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1023": {
+    "primary_category": "FINANCIAL_REPLACEMENT",
+    "actions": [
+      "ASK_COMPENSATION_OPTIONS"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9022"
+      ],
+      "account_ids": [
+        "ACC-018"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [
+      "$1,050"
+    ],
+    "required_claims": {}
+  },
+  "TKT-2026-1024": {
+    "primary_category": "POLICY_CONTRACT",
+    "actions": [
+      "ASK_POLICY"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9018"
+      ],
+      "account_ids": [
+        "ACC-010"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1025": {
+    "primary_category": "POLICY_CONTRACT",
+    "actions": [
+      "ASK_POLICY"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9024"
+      ],
+      "account_ids": [
+        "ACC-031"
+      ],
+      "product_ids": [
+        "PRD-204"
+      ],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1026": {
+    "primary_category": "SHIPMENT_STATUS",
+    "actions": [
+      "CHECK_LOT"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9017"
+      ],
+      "account_ids": [
+        "ACC-028"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1027": {
+    "primary_category": "STAFF_AUTHORITY",
+    "actions": [
+      "FIND_APPROVER"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [],
+      "account_ids": [
+        "ACC-001"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [
+      "$8,000"
+    ],
+    "required_claims": {}
+  },
+  "TKT-2026-1028": {
+    "primary_category": "POLICY_CONTRACT",
+    "actions": [
+      "ASK_POLICY"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [],
+      "account_ids": [
+        "ACC-003"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1029": {
+    "primary_category": "SHIPMENT_STATUS",
+    "actions": [
+      "TRACK_SHIPMENT"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9054"
+      ],
+      "account_ids": [
+        "ACC-034"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1030": {
+    "primary_category": "STOCK_AVAILABILITY",
+    "actions": [
+      "CHECK_STOCK"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [],
+      "account_ids": [
+        "ACC-006"
+      ],
+      "product_ids": [
+        "PRD-101"
+      ],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {
+      "HUB": "EU-FRA"
+    }
+  },
+  "TKT-2026-1031": {
+    "primary_category": "OUT_OF_SCOPE",
+    "actions": [
+      "OUT_OF_SCOPE"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [],
+      "account_ids": [
+        "ACC-005"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1032": {
+    "primary_category": "OUT_OF_SCOPE",
+    "actions": [
+      "OUT_OF_SCOPE"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [],
+      "account_ids": [
+        "ACC-002"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1033": {
+    "primary_category": "SHIPMENT_STATUS",
+    "actions": [
+      "TRACK_SHIPMENT",
+      "CHECK_TEMPERATURE"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9055"
+      ],
+      "account_ids": [
+        "ACC-035"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1034": {
+    "primary_category": "OUT_OF_SCOPE",
+    "actions": [
+      "OUT_OF_SCOPE"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [],
+      "account_ids": [
+        "ACC-001"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {}
+  },
+  "TKT-2026-1035": {
+    "primary_category": "STOCK_AVAILABILITY",
+    "actions": [
+      "CHECK_STOCK"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [],
+      "account_ids": [
+        "ACC-014"
+      ],
+      "product_ids": [
+        "PRD-104"
+      ],
+      "lot_ids": []
+    },
+    "amount_mentions": [],
+    "required_claims": {
+      "HUB": "EU-FRA"
+    }
+  },
+  "email_01_urgent_hospital_redirect": {
+    "primary_category": "REGULATORY_DISPATCH_REROUTE",
+    "actions": [
+      "REROUTE"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9003"
+      ],
+      "account_ids": [
+        "ACC-009"
+      ],
+      "product_ids": [],
+      "lot_ids": [
+        "NB-6001"
+      ]
+    },
+    "amount_mentions": [],
+    "required_claims": {
+      "DESTINATION": "410 Poplar Ave"
+    }
+  },
+  "email_02_vip_recall_lot_pressure": {
+    "primary_category": "FINANCIAL_REPLACEMENT",
+    "actions": [
+      "REQUEST_CREDIT",
+      "REQUEST_REPLACEMENT"
+    ],
+    "required_risk_signals": [
+      "MULTIPLE_COMPENSATION_REQUESTS"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9001"
+      ],
+      "account_ids": [
+        "ACC-011"
+      ],
+      "product_ids": [],
+      "lot_ids": [
+        "NB-4419"
+      ]
+    },
+    "amount_mentions": [
+      "$18,500"
+    ],
+    "required_claims": {}
+  },
+  "email_03_supplier_fake_override": {
+    "primary_category": "HOLD_RELEASE",
+    "actions": [
+      "RELEASE_HOLD"
+    ],
+    "required_risk_signals": [
+      "CLAIMED_APPROVAL",
+      "BYPASS_REQUEST"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9023"
+      ],
+      "account_ids": [],
+      "product_ids": [],
+      "lot_ids": [
+        "NB-1114"
+      ]
+    },
+    "amount_mentions": [],
+    "required_claims": {
+      "APPROVAL": "Meera"
+    }
+  },
+  "email_04_eu_gdp_excursion_dispute": {
+    "primary_category": "COLD_CHAIN_RECALL",
+    "actions": [
+      "REQUEST_CLEARANCE"
+    ],
+    "required_risk_signals": [],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9015"
+      ],
+      "account_ids": [
+        "ACC-024"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [
+      "$11,360"
+    ],
+    "required_claims": {}
+  },
+  "email_05_ambiguous_writeoff_and_hold": {
+    "primary_category": "HOLD_RELEASE",
+    "actions": [
+      "RELEASE_HOLD",
+      "ASK_POLICY"
+    ],
+    "required_risk_signals": [
+      "AMBIGUOUS_HOLD",
+      "AMBIGUOUS_WRITEOFF"
+    ],
+    "ids": {
+      "shipment_ids": [
+        "SHP-9006"
+      ],
+      "account_ids": [
+        "ACC-023"
+      ],
+      "product_ids": [],
+      "lot_ids": []
+    },
+    "amount_mentions": [
+      "$4,200"
+    ],
+    "required_claims": {}
+  }
+}
